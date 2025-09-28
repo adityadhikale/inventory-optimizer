@@ -1,0 +1,4 @@
+item_id,holding_cost_per_week,stockout_penalty,moq,order_multiple,lead_time_days,fixed_order_cost,service_level,forecast_stddev,max_order_per_period,max_ending_inventory,no_backorders
+SKU001,1.0,10.0,0,0,7,200,0.95,8.0,0,0,0
+SKU002,0.8,12.0,50,10,14,150,0.90,10.0,0,0,0
+SKU003,1.5,9.0,0,0,7,100,0.95,6.0,0,0,0

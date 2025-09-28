@@ -1,0 +1,3 @@
+total_order_qty,num_order_events,avg_ending_inventory,max_ending_inventory,total_backorders,stockout_weeks,item_id
+498.0,3,47.9944,113.1592,0.0,0,SKU001
+291.0,3,32.15205,63.8694,0.0,0,SKU003
